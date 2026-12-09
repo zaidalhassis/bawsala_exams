@@ -1,0 +1,19 @@
+{
+  "name": "امتحانات المستوى - جامعة مؤتة",
+  "short_name": "امتحانات المستوى",
+  "description": "منصة امتحانات المستوى لجامعة مؤتة - من بوصلة",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#FFFFFF",
+  "theme_color": "#6D0E26",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
