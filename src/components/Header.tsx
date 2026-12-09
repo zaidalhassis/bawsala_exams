@@ -2,13 +2,12 @@ import { useState } from 'react';
 import { ExternalLink, Menu, X } from 'lucide-react';
 import { BAWSALA_LOGO_URL, BAWSALA_URL } from '@/lib/constants';
 
-type TabKey = 'home' | 'exams' | 'instructions' | 'manage';
+type TabKey = 'home' | 'exams' | 'instructions';
 
 const navItems: { key: TabKey; label: string }[] = [
   { key: 'home', label: 'الرئيسية' },
   { key: 'exams', label: 'امتحانات المستوى' },
   { key: 'instructions', label: 'تعليمات الامتحان' },
-  { key: 'manage', label: 'إدارة الأسئلة' },
 ];
 
 type HeaderProps = {
@@ -108,27 +107,4 @@ export default function Header({ active, onNavigate }: HeaderProps) {
               <button
                 key={item.key}
                 onClick={() => go(item.key)}
-                className={`rounded-full px-4 py-2.5 text-right text-sm font-bold transition-colors ${
-                  active === item.key ? 'bg-maroon text-white' : 'text-ink hover:bg-maroon-50'
-                }`}
-              >
-                {item.label}
-              </button>
-            ))}
-            <a
-              href={BAWSALA_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="flex items-center justify-center gap-1 rounded-full px-4 py-2.5 text-sm font-bold text-maroon hover:bg-maroon-50"
-            >
-              موقع بوصلة
-              <ExternalLink className="h-4 w-4" />
-            </a>
-          </nav>
-        </div>
-      )}
-    </header>
-  );
-}
-
-export type { TabKey };
+                className={`rounded-full px-4 py-2.5 text-right text-sm font-bold transition-colors
